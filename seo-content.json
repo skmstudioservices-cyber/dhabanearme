@@ -1,0 +1,69 @@
+{
+  "origin": "https://dhabanearme.pages.dev",
+  "siteName": "Dhabas Near Me",
+  "slug": "highway-dhaba-visit-and-food-checklist",
+  "categoryLabel": "dhaba",
+  "kicker": "Highway food and travel",
+  "title": "Finding a Dhaba Near You: Highway Stops, Food Checks, Parking and Travel Planning",
+  "description": "Choose a nearby dhaba with practical checks for route access, meal options, food handling, parking, facilities and safe highway stops.",
+  "intro": "A dhaba can be a convenient stop on a road journey, but opening hours, parking, facilities and menu availability may change. Confirm the location and access before leaving the highway, and use a safe, authorised place to stop rather than turning suddenly for a map pin.",
+  "guideCardTitle": "Dhaba guide: highway access, food and travel checks",
+  "guideCardDescription": "Plan a highway food stop and check facilities, parking and current access before turning off the road.",
+  "sections": [
+    {
+      "heading": "Plan a safe stop and verify the entrance",
+      "body": "A business pin may be on a service road, opposite carriageway or a restricted stretch. Check the route, legal turn, parking entrance and whether the stop is accessible from your direction of travel. Avoid stopping on a shoulder or making an unsafe U-turn to reach a place shown on the map.",
+      "points": [
+        "Confirm the entrance and road direction before leaving the route.",
+        "Use designated parking and avoid blocking traffic or emergency access.",
+        "Check whether the stop accommodates cars, buses or larger vehicles.",
+        "Plan a break before fatigue makes driving unsafe."
+      ]
+    },
+    {
+      "heading": "Check menu, food handling and facilities",
+      "body": "Menus can change with time of day and supply. Ask what is available, whether drinking water and washrooms are provided, and whether prices are shown before ordering. Look for clean serving areas, covered food, handwashing access and staff who can explain ingredients when a dietary restriction matters.",
+      "points": [
+        "Ask about current menu and portion or price before ordering.",
+        "Check visible cleanliness and food covering at the counter.",
+        "Ask about ingredients for allergy or dietary concerns.",
+        "Confirm toilet, handwashing and drinking-water availability."
+      ]
+    },
+    {
+      "heading": "Use journey information without assuming live availability",
+      "body": "A map listing may not show current operating hours, fuel, parking capacity or crowd levels. Call the dhaba if the stop is important to your route or group. Keep valuables secured, supervise children in vehicle areas and return to the road only when safe and rested.",
+      "points": [
+        "Confirm late-night service and facilities directly.",
+        "Keep valuables out of sight and lock the vehicle.",
+        "Watch children near vehicle movement and parking areas.",
+        "Do not drive when tired; arrange a safe rest break."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are highway dhabas open 24 hours?",
+      "a": "Not all dhabas operate around the clock. Hours vary by location and season; call the stop or check its current official listing before relying on it for a night journey."
+    },
+    {
+      "q": "Can a map pin show the correct side of the highway?",
+      "a": "Not always. Verify the entrance, service road and legal turn from your direction of travel before approaching."
+    },
+    {
+      "q": "What should I check before eating at a roadside dhaba?",
+      "a": "Look at visible cleanliness, food covering, serving practices and drinking-water arrangements. Ask about ingredients if an allergy or dietary restriction is important."
+    },
+    {
+      "q": "Do dhabas always provide parking and washrooms?",
+      "a": "Facilities differ. Confirm vehicle space, washroom access and any charges directly before setting out."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Food Safety and Standards Authority of India",
+      "url": "https://www.fssai.gov.in/",
+      "note": "Food safety information and regulatory resources."
+    }
+  ]
+}
