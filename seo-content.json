@@ -65,5 +65,66 @@
       "url": "https://www.fssai.gov.in/",
       "note": "Food safety information and regulatory resources."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "highway-dhaba-food-parking-and-rest-break-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "dhaba",
+      "title": "Highway Dhaba Checklist: Food, Parking, Clean Facilities and Rest Breaks",
+      "description": "Plan a highway food stop with practical checks for access, parking, food handling, drinking water, washrooms and safe onward travel.",
+      "intro": "A dhaba listing can help identify a possible stop, but it cannot guarantee current opening, food availability or facility condition. Choose a safe place to pull in, check the facilities on arrival and avoid rushing back into traffic when tired.",
+      "sections": [
+        {
+          "heading": "Check the approach, parking and surroundings",
+          "body": "A food stop may be on a service road or accessible only from one direction. Confirm the entrance and follow road signs rather than making an unsafe turn or stopping on the shoulder. Park in a designated area, keep valuables secure and choose a well-lit place when travelling after dark.",
+          "points": [
+            "Check the legal entrance and direction of approach.",
+            "Use designated parking and avoid blocking the highway or service road.",
+            "Keep valuables secure and note the vehicle's parking position."
+          ]
+        },
+        {
+          "heading": "Check food and drinking-water arrangements",
+          "body": "Menus, preparation practices and ingredients vary by outlet. Check that food is handled and served in a clean environment, and ask staff about ingredients when dietary needs or allergies matter. Use sealed drinking water where preferred and avoid assuming that a map rating confirms hygiene.",
+          "points": [
+            "Choose food prepared and served in visibly clean conditions.",
+            "Ask about ingredients if allergies or dietary restrictions apply.",
+            "Check drinking-water packaging and serving arrangements."
+          ]
+        },
+        {
+          "heading": "Use the break to rest and plan safely",
+          "body": "A stop is a chance to stretch, use facilities and reassess the route. Check the condition of washrooms and availability of basic supplies before relying on them. If you are sleepy, do not treat a short meal stop as a substitute for adequate rest; resume driving only when safe and alert.",
+          "points": [
+            "Check toilet and handwashing facilities on arrival.",
+            "Take a proper rest break when fatigued rather than rushing.",
+            "Confirm your next route segment before rejoining traffic."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a dhaba listing confirm that food or washrooms are available?",
+          "a": "No. Facilities and menus can change. Check directly with staff when you arrive."
+        },
+        {
+          "q": "How do I find a highway dhaba from my direction of travel?",
+          "a": "Check the exact entrance, service road and legal turn. A nearby pin may be on the opposite carriageway."
+        },
+        {
+          "q": "Are online ratings a guarantee of food hygiene?",
+          "a": "No. Ratings are subjective and may be outdated. Check current conditions and use official food-safety resources for formal concerns."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Food Safety and Standards Authority of India",
+          "url": "https://www.fssai.gov.in/",
+          "note": "Official food-safety standards and consumer information."
+        }
+      ]
+    }
   ]
 }
